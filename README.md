@@ -1,1 +1,1 @@
-Este é o meu comutador: 1
+Este é o meu comitador: 1
